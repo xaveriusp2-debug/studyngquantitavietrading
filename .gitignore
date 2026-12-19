@@ -3,3 +3,5 @@ __pycache__/
 *.db
 .env
 .venv/
+daily_closing_snapshots_v1.csv
+emiten_decisions_v1.csv

@@ -1,0 +1,70 @@
+# Institutional Quant Desk Theme — Restrained Matte Dark Palette
+# Designed for high-density financial data without visual noise
+
+[theme]
+base = "dark"
+primaryColor = "#2563EB"
+backgroundColor = "#0B0E14"
+secondaryBackgroundColor = "#12161F"
+codeBackgroundColor = "#151A24"
+textColor = "#E6EAF2"
+linkColor = "#60A5FA"
+borderColor = "#1F2633"
+codeTextColor = "#CBD5E1"
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "6px"
+buttonRadius = "6px"
+
+font = "'IBM Plex Sans':https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
+headingFont = "'IBM Plex Sans':https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@500;600;700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap"
+baseFontSize = 14
+baseFontWeight = 400
+codeFontSize = "13px"
+headingFontSizes = ["26px", "20px", "16px", "14px", "13px", "12px"]
+headingFontWeights = [600, 600, 600, 600, 500, 500]
+linkUnderline = false
+
+greenColor = "#22C55E"
+redColor = "#EF4444"
+yellowColor = "#D97706"
+orangeColor = "#EA580C"
+blueColor = "#3B82F6"
+violetColor = "#8B5CF6"
+grayColor = "#8B95A5"
+
+chartCategoricalColors = [
+    "#3B82F6",
+    "#22C55E",
+    "#D97706",
+    "#EF4444",
+    "#8B5CF6",
+    "#14B8A6",
+    "#94A3B8",
+    "#F97316",
+]
+
+chartSequentialColors = [
+    "#0F172A",
+    "#172554",
+    "#1E3A8A",
+    "#1D4ED8",
+    "#2563EB",
+    "#3B82F6",
+    "#60A5FA",
+    "#93C5FD",
+    "#BFDBFE",
+    "#DBEAFE",
+]
+
+dataframeBorderColor = "#1F2633"
+dataframeHeaderBackgroundColor = "#151A24"
+
+[theme.sidebar]
+backgroundColor = "#0E121A"
+secondaryBackgroundColor = "#151A24"
+codeBackgroundColor = "#151A24"
+textColor = "#E6EAF2"
+borderColor = "#1F2633"
+primaryColor = "#2563EB"

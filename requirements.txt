@@ -1,4 +1,4 @@
-streamlit
+streamlit>=1.57.0
 pandas
 numpy
 yfinance
@@ -8,3 +8,5 @@ hmmlearn
 scikit-learn
 streamlit-autorefresh
 requests
+lxml
+beautifulsoup4
